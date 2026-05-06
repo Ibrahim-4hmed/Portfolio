@@ -101,25 +101,6 @@ i {
     padding: var(--section-p-y) var(--section--px);
     scroll-margin-top: 50px ;
 }
-/* popups */
-.popup {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    font-weight: 600;
-    padding: 10px;
-    border: 1px solid #ccc;
-    position: fixed;
-    right: 20px;
-    bottom: 30px;
-    border-radius: var(--border-5);
-    text-align: center;
-    visibility:hidden ;
-    i {
-        font-size: 2rem;
-        margin-bottom: 10px;
-    }
-}
 /* header  */
 header {
     padding:20px 60px;
@@ -188,6 +169,7 @@ main > section.show {
 /* landing */
 section.landing {
     height: 100vh;
+    max-width: 98vw;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -197,7 +179,7 @@ section.landing {
     color: var(--text-color);
 }
 section.landing > div {
-    flex: 50%;
+    flex-basis: 50%;
 }
 /* landing img */
 section.landing > .img {
@@ -580,7 +562,6 @@ footer {
     padding: 30px;
     background-color: var(--main-color);
     color: white;
-    margin-top: 30px;
 }
 footer p:first-child {
     font-weight: 700;
